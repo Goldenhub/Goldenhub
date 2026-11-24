@@ -6,7 +6,7 @@
 #### I'm a Software Product developer.
 #### I collaborate with startups and founders to build scalable products that drive sales.
 
-- 🔭 I’m currently building a brand with my team
+- 🔭 I’m currently building Fileway and Mongeesy
 - 👯 I’m looking to collaborate on building scalable products
 - 💬 Ask me about anything web development
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/goldenazubuike) | [Twitter(X)](https://twitter.com/gazu_chi)
